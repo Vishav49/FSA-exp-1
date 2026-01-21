@@ -1,0 +1,108 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Center the container */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main bank card */
+div {
+    background-color: #ffffff;
+    padding: 30px;
+    width: 320px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Balance text */
+h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+#balance {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* Label */
+label {
+    font-weight: bold;
+    color: #555;
+}
+
+/* Input field */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* Buttons */
+button {
+    width: 45%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #fff;
+    transition: background 0.3s;
+}
+
+/* Deposit button */
+#b1 {
+    background-color: #27ae60;
+}
+
+#b1:hover {
+    background-color: #1e8449;
+}
+
+/* Withdraw button */
+#b2 {
+    background-color: #e74c3c;
+}
+
+#b2:hover {
+    background-color: #c0392b;
+}
+
+/* Message text */
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Responsive for small screens */
+@media (max-width: 400px) {
+    div {
+        width: 90%;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 8px;
+    }
+}
